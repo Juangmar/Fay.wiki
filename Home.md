@@ -3,4 +3,4 @@ Fay is an app that unifies many personal-organization features in one single app
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE) file for details
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details
