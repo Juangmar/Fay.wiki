@@ -1,4 +1,4 @@
-Project unter MIT License
+Fay is licensed under the MIT License
 
 Copyright (c) 2018 Juan Gómez-Martinho González
 
